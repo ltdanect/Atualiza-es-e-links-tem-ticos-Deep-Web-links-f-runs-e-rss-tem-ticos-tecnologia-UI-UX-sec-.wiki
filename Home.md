@@ -1,30 +1,32 @@
-CONTATO: biwcg7x@elude.in
-
+CONTATO: biwcg7x@elude.in <br>
+blog ---> http://pwbsljvb2hegqldt.onion/downloadzz.html<br>
 <br>
 ‥…━━━━━━━REDES SOCIAIS DEEP WEB: ━━━━━━━…‥・
 <br>
-http://galaxy3m2mn5iqtn.onion/<br>
-http://tapiin47iqdfoqh6.onion<br>
-http://fvonf7lqhr7lfqrn.onion (AGORA)<br>
-http://psycnets7z6tvqpa.onion <br>
+[http://galaxy3m2mn5iqtn.onion/](http://galaxy3m2mn5iqtn.onion/)<br>
+[http://tapiin47iqdfoqh6.onion](http://tapiin47iqdfoqh6.onion)<br>
+[http://fvonf7lqhr7lfqrn.onion ](http://fvonf7lqhr7lfqrn.onion )(AGORA)<br>
+[http://psycnets7z6tvqpa.onion ](http://psycnets7z6tvqpa.onion )<br>
 <br>
 ‥…━━━━━━━━━━━━━━…‥・
 <br>
-http://ltdanect.co.nf/downloadzz.html
-Mirror Onion -------> http://pwbsljvb2hegqldt.onion/downloadzz.html
-
 deepdot35wvmeyd5.onion => deepdot35wvmeyd5.onion.pet
 https://darknetmarkets.org/feed/
-
+<br>
 onion.pet(2018)
+<br>
 onion.to(2017,2018)
+<br>
 onion.best (desativado)
-
+<br>
 https://thehiddenwiki.org
+<br>
 https://thehiddenwiki.org/feed/
-
+<br>
 facebookcorewwwi.onion
+<br>
 Twitter clone----->> http://npdaaf3s3f2xrmlo.onion/
+<br>
 ‥…━━━━━━━━━━━━━━--------------------------------…‥・
 Comunidades brasileiras na deep web ---->>> [https://blog.deepwebbrasil.com/irc-e-comunidades-brasileiras-na-deep-web/](https://blog.deepwebbrasil.com/irc-e-comunidades-brasileiras-na-deep-web/)
 
