@@ -10,6 +10,8 @@ blog ---> http://pwbsljvb2hegqldt.onion/downloadzz.html<br>
 <br>
 ‥…━━━━━━━━━━━━━━…‥・
 <br>
+████████████████████████████████████████████████████
+<br>
 deepdot35wvmeyd5.onion => deepdot35wvmeyd5.onion.pet
 https://darknetmarkets.org/feed/
 <br>
@@ -27,7 +29,7 @@ facebookcorewwwi.onion
 <br>
 Twitter clone----->> http://npdaaf3s3f2xrmlo.onion/
 <br>
-‥…━━━━━━━━━━━━━━--------------------------------…‥・
+‥…━━━━━━━━━━━━━━--------------------------------…‥・<br>
 Comunidades brasileiras na deep web ---->>> [https://blog.deepwebbrasil.com/irc-e-comunidades-brasileiras-na-deep-web/](https://blog.deepwebbrasil.com/irc-e-comunidades-brasileiras-na-deep-web/)
 
 http://zlal32teyptf4tvi.onion.pet/
