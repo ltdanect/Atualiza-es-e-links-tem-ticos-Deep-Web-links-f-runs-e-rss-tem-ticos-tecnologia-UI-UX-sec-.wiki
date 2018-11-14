@@ -1,4 +1,4 @@
-CONTATO: biwcg7x@elude.in <br>
+ENVIO DE LINKS---> biwcg7x@elude.in <br>
 blog ---> http://pwbsljvb2hegqldt.onion/downloadzz.html<br>
 <br>
 ‥…━━━━━━━REDES SOCIAIS DEEP WEB: ━━━━━━━…‥・
