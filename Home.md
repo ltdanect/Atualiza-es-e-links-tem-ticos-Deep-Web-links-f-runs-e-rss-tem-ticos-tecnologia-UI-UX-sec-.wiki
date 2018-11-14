@@ -1,5 +1,3 @@
-<img src ="https://scontent-gru2-1.xx.fbcdn.net/v/t1.0-9/20953144_699160216942770_9007953652599723038_n.jpg?_nc_cat=108&oh=86e2ffbfab05bca323fcf65d54c665c3&oe=5C4499EA" style ="width:20%">
-
 http://ltdanect.co.nf/downloadzz.html
 Mirror Onion -------> http://pwbsljvb2hegqldt.onion/downloadzz.html
 
