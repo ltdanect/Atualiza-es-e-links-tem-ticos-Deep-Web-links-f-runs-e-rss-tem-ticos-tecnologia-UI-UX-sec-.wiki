@@ -1,6 +1,18 @@
 ENVIO DE LINKS---> biwcg7x@elude.in <br>
 blog ---> http://pwbsljvb2hegqldt.onion/downloadzz.html<br>
 <br>
+Gateways:
+<br>
+onion.city (2018?)
+<br>
+onion.ly(2018)
+<br>
+onion.pet(2018)
+<br>
+onion.to(2017,2018)
+<br>
+onion.best (desativado)
+<br>
 ‥…━━━━━━━REDES SOCIAIS DEEP WEB: ━━━━━━━…‥・
 <br>
 [http://galaxy3m2mn5iqtn.onion/](http://galaxy3m2mn5iqtn.onion/)<br>
@@ -21,12 +33,7 @@ outros links:<br>
 deepdot35wvmeyd5.onion => deepdot35wvmeyd5.onion.pet
 https://darknetmarkets.org/feed/
 <br>
-onion.pet(2018)
-<br>
-onion.to(2017,2018)
-<br>
-onion.best (desativado)
-<br>
+
 https://thehiddenwiki.org
 <br>
 https://thehiddenwiki.org/feed/
