@@ -1,6 +1,7 @@
 ENVIO DE LINKS---> biwcg7x@elude.in <br>
 blog ---> http://pwbsljvb2hegqldt.onion/downloadzz.html<br>
 <br>
+ [HIDDEN WIKI 2019](http://z5taguvepvuevyp3.onion.pet)
 Gateways:
 <br>
 onion.city (2018?)
