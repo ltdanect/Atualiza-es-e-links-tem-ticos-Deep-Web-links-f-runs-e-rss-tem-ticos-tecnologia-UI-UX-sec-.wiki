@@ -46,6 +46,9 @@ Twitter clone----->> http://npdaaf3s3f2xrmlo.onion/
 ‥…━━━━━━━━━━━━━━--------------------------------…‥・<br>
 Comunidades brasileiras na deep web ---->>> [https://blog.deepwebbrasil.com/irc-e-comunidades-brasileiras-na-deep-web/](https://blog.deepwebbrasil.com/irc-e-comunidades-brasileiras-na-deep-web/)
 
+[Pirataria Mil Grau](http://2ooosblmcnaqvmju.onion.pet/)
+
+
 http://zlal32teyptf4tvi.onion.pet/
 http://xmh57jrzrnw6insl.onion.pet/
 http://torgatedga35slsu.onion.pet/
